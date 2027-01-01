@@ -1,0 +1,1 @@
+{"available":false,"front_man":"contest_scout","network":"contest_scout","protocol":"nsdeploy-agent-mcp/v1","reason":"Static bundle; no public MCP facade. Other agent sites can load contest_scout.network.json via agent-manifest.json."}
