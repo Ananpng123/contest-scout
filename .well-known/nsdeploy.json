@@ -1,0 +1,1 @@
+{"brand":"Contest Scout Assistant","networks":[{"front_man":"contest_scout","hocon":"../contest_scout.network.json","manifest":"../agent-manifest.json","name":"contest_scout"}]}
